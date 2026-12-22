@@ -1,0 +1,6 @@
+{
+  "name": "PUBG Gaming Assistant",
+  "description": "Premium dark tactical gaming companion featuring sensitivity optimization, gyroscope guides, recoil training routines, device refresh rate insights, and local profile presets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

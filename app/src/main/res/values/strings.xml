@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">PUBG Gaming Assistant</string>
+    <string name="app_tagline">Tactical Calibration Suite</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_sensitivity">Sens</string>
+    <string name="nav_gyroscope">Gyro</string>
+    <string name="nav_recoil">Recoil</string>
+    <string name="nav_device">Device</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_app_logo">PUBG Gaming Assistant emblem</string>
+    <string name="cd_hero_banner">Tactical neon grid dashboard banner</string>
+    <string name="cd_recoil_banner">Precision ballistic target calibration banner</string>
+    <string name="cd_profile_avatar">Player tactical avatar</string>
+    <string name="cd_open_profile">Open user profile</string>
+    <string name="cd_back">Navigate back</string>
+
+    <!-- Fair play notice -->
+    <string name="fair_play_title">100% Fair-Play Companion</string>
+    <string name="fair_play_desc">Read-only guidance tool. Zero game file edits, zero overlays, zero automation, zero unnecessary permissions.</string>
+</resources>
